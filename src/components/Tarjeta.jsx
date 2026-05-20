@@ -2,6 +2,7 @@
  * Componente Tarjeta
  * Muestra una tarjeta con información del producto
  */
+//import './estilos.css'
 function Tarjeta(props){
     return (
         <div>

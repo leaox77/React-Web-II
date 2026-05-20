@@ -1,0 +1,17 @@
+.caja {
+    border: 2px white solid;
+    border-radius: 30px;
+    box-shadow: 3px 4px 2px;
+    margin-bottom: 20px;
+    width: 30%;
+}
+
+.titulo {
+    color: antiquewhite;
+    text-decoration: line-through;
+}
+
+.precio {
+    color: greenyellow;
+    text-decoration: double;
+}
