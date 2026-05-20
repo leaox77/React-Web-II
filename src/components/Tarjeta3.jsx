@@ -1,14 +1,15 @@
 // Componente Tarjeta3.
 // Recibe los datos de nombre y precio a través de props.
+import './estilosTarjeta.css'
 function Tarjeta3({nombre, precio}){
 
     return (
         // Contenedor principal del componente.
-        <div>
+        <div className='caja'>
             {/*Muestra el nombre recibido por props.*/}
-            <h3>{nombre}</h3>
+            <h3 className='titulo'>{nombre}</h3>
             {/*Muestra el precio recibido por props.*/}
-            <p>{precio}</p>
+            <p className='precio'>{precio}</p>
         </div>
     )
 }

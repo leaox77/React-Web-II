@@ -7,6 +7,8 @@ import Footer from "./components/Footer";
 import Tarjeta from "./components/Tarjeta";
 import Tarjeta2 from "./components/Tarjeta2";
 import Tarjeta3 from "./components/Tarjeta3";
+import Contador from "./components/Contador";
+import FormularioUsuario from "./components/FormularioUsuario";
 
 function App(){
   // Lista de productos que luego se renderiza de forma dinámica.
@@ -25,6 +27,8 @@ function App(){
       */}
       {/** Encabezado de la página */}
       <Header />
+      <Contador/>
+      <FormularioUsuario/>
       {/** Sección principal del contenido */}
       <Main />
       {/** Pie de página */}
