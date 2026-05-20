@@ -9,6 +9,8 @@ import Tarjeta2 from "./components/Tarjeta2";
 import Tarjeta3 from "./components/Tarjeta3";
 import Contador from "./components/Contador";
 import FormularioUsuario from "./components/FormularioUsuario";
+import Nombre from "./components/Nombre";
+import HandleChange from "./components/HandleChange";
 
 function App(){
   // Lista de productos que luego se renderiza de forma dinámica.
@@ -29,6 +31,8 @@ function App(){
       <Header />
       <Contador/>
       <FormularioUsuario/>
+      <Nombre/>
+      <HandleChange/>
       {/** Sección principal del contenido */}
       <Main />
       {/** Pie de página */}
